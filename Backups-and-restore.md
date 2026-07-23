@@ -42,7 +42,7 @@ Good reasons to use a collection backup:
 Use this to save or migrate your **whole DVinyl server** in one file.
 
 - **What is inside:** all users, every collection with all of its items, every collection's settings,
-  and the login logs. One file, the complete picture.
+  your no-code plugin types, and the login logs. One file, the complete picture.
 - **Export:** open the **instance admin** page, find the **Instance backup** section, and click
   **Export**.
 - **Import:** in the same section, click **Import** and pick the file.

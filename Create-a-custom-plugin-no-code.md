@@ -81,6 +81,11 @@ built-in ones.
   database, they just become hidden until you recreate a type with the same name.
 - There is a limit of 30 custom plugins per instance, which is plenty for most collectors.
 
+> [!NOTE]
+> Your no-code plugins are saved in the **database**, so they are included in an
+> [instance backup](Backups-and-restore) and survive server updates and restarts, just like your
+> items. Nothing special to configure, even on Docker.
+
 ## Sharing your idea
 
 Built a type that others would love, or wish a certain type had online lookup? Tell me about it by
