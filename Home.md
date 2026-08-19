@@ -15,8 +15,8 @@ collection manager.
 - **[DVinyl on your phone](DVinyl-on-your-phone)** Install DVinyl as an app and add items on the go.
 - **[Customizing your instance](Customizing-your-instance)** Make DVinyl yours with themes, dashboard
   widgets, navbar shortcuts and more.
-- **[Users and sharing](Users-and-sharing)** Collections, user roles, sharing your library and
-  single sign-on.
+- **[Users and sharing](Users-and-sharing)** Collections, user roles, sharing your library, public
+  share links and single sign-on.
 - **[Backups and restore](Backups-and-restore)** Save, move and restore your data: collection
   backups versus whole-instance backups.
 - **[Create a custom plugin (no code)](Create-a-custom-plugin-no-code)** Build your own collection
