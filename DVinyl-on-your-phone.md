@@ -1,6 +1,6 @@
 # DVinyl on your phone
 
-DVinyl is built to work well on a phone, and you can install it like a real app straight from your
+DVinyl is built to feel like a real app on a phone, and you can install it like one straight from your
 browser. Handy for checking your shelf in a shop, or adding something the moment it arrives.
 
 ## Install it as an app (PWA)
@@ -12,22 +12,73 @@ DVinyl is a **Progressive Web App**, so no app store is involved. You install it
 - **iPhone/iPad (Safari):** open DVinyl, tap the **Share** button, then **Add to Home Screen**.
 
 You get an icon on your home screen and a full-screen, app-like experience. It still talks to your
-own server, so your data never leaves it.
+own server, so your data never leaves it. Once installed, DVinyl keeps its content clear of the notch
+and the home indicator, tints the status bar with your current theme, and works in portrait and
+landscape alike.
+
+## Finding your way around
+
+On a phone, DVinyl swaps the desktop menu for a **tab bar** at the bottom of the screen:
+
+| Tab | What it opens |
+| :--- | :--- |
+| **Home** | Your dashboard |
+| **Collection** | The active collection |
+| **+** | The add sheet (see below) |
+| **Lists** | Your [lists and playlists](Lists-and-playlists) |
+| **Account** | Your account page |
+
+The tab bar shrinks down to its icons while you scroll down a long page, and comes back as soon as
+you scroll up. Deeper pages (an item, a list, a settings page) get a **back** button at the top.
+
+### The dashboard
+
+The phone dashboard is laid out like an app home screen: a greeting, tiles for your wishlist and your
+lists, a row of your **latest additions** to swipe through, your wishlist, and compact stats. Your
+[navbar shortcuts](Customizing-your-instance#navbar-shortcuts) show up as **chips** you can tap.
+
+### The collection
+
+- The collection's name sits at the top as a large title. Tap it to **switch collection**.
+- Search, sort and the view switcher (grid, table, [shelf](Virtual-shelves)) always stay in sight.
+  The other filters fold away behind a **Filters** button, and the type filters scroll sideways.
+- A **wishlist** shortcut sits right there too.
+
+### An item
+
+Item pages are laid out for a collector, not a media player:
+
+- Swipe through **every image** of the item, with dots showing where you are.
+- A chip tells you at a glance whether the item is in your **collection** or your **wishlist**.
+- The main actions sit in a row, and **More** opens a sheet with the rest (print a label, copy to a
+  new entry, add to a list, delete...).
+- **Your copy** (format, condition, location, notes) comes before the edition details.
+
+### The account page
+
+The **Account** tab (or a tap on the collection's title) opens a page of grouped cards: your
+**collections**, **administration**, **appearance**, your **settings**, and **log out**. The admin,
+instance and personalization pages open on a menu of their sections, each one on its own screen, and
+**back** brings you to the menu.
 
 ## Adding items on the go
 
-Everything you do on desktop works on mobile too:
+Tap the **+** in the tab bar. A sheet shows your types as a grid of tiles: pick one, then pick how to
+add the item:
 
-- **Search** a title, artist or author and pick the match.
-- **Add by hand** for anything without an online match.
-- Move things between your **wishlist** and your **collection**.
+1. **Scan a barcode** with your camera.
+2. **Search** by title, name or reference.
+3. **Search with a photo**, if your instance has the [AI assist](AI-assist) turned on.
+4. **Manual entry**, filling in the details yourself.
 
 ### Scan a barcode with your camera
 
-This is where a phone shines. On the add screen, tap **Scan**, allow camera access, and point your
-**rear camera** at the barcode on the packaging. DVinyl reads it and looks up the matching release
-for you, so you barely type anything. It recognizes the usual retail barcodes (EAN-13, EAN-8, UPC-A
-and UPC-E).
+This is where a phone shines. Choose **Scan a barcode**, allow camera access, and point your **rear
+camera** at the barcode on the packaging. DVinyl reads it and looks up the matching release for you,
+so you barely type anything. It recognizes the usual retail barcodes (EAN-13, EAN-8, UPC-A and UPC-E).
+
+The same scanner sits in the collection's search bar: scan something you already own, and DVinyl
+opens it straight away if exactly one item matches.
 
 > [!IMPORTANT]
 > Browsers only allow camera access over a **secure connection**. The scanner works on `localhost`
@@ -38,10 +89,11 @@ and UPC-E).
 
 ## Tips
 
-- Set a **quick add** shortcut for your most common type, so adding an item on mobile is one tap. See
+- Unpacking a whole box? Turn on **Scan mode** in the personalization page: a scanned ISBN with a
+  single match is added straight away, and you land back on the scanner for the next one.
+- Add **navbar shortcuts** for the filtered views you check most (for example "Vinyls" or "4K
+  movies"): they become one-tap chips on the phone dashboard. See
   [Customizing your instance](Customizing-your-instance).
-- Add **navbar shortcuts** for the filtered views you check most (for example "Vinyls" or "Wishlist")
-  to save scrolling on a small screen.
 
 ---
 

@@ -1,7 +1,7 @@
 # Create a custom plugin (no code)
 
-DVinyl comes with music, books, movies, games and LEGO, but your shelf might hold something else:
-action figures, trading cards, board games, wine, sneakers, you name it. With the built-in **plugin
+DVinyl comes with music, books, movies, games, LEGO and board games, but your shelf might hold
+something else: action figures, trading cards, wine, sneakers, you name it. With the built-in **plugin
 editor**, you can create your own collection type in a few minutes, without writing any code.
 
 > [!NOTE]
@@ -14,6 +14,13 @@ editor**, you can create your own collection type in a few minutes, without writ
 - You need to be an **admin** of the collection.
 - Open the **Plugin editor** page (the "Create a new plugin" section of the admin area).
 - Your new type becomes usable **immediately** after saving, no restart needed.
+
+## Let AI draft it (optional)
+
+If your instance has the [AI assist](AI-assist) turned on, the editor starts with an **Or describe it
+and let AI draft it** box. Type one sentence, like "Old glass Coca-Cola bottles", and press
+**Generate**: the AI fills in a name, an icon, a few custom fields and formats. Nothing is saved yet,
+it only fills in the form below, so go through the steps as usual and adjust whatever you like.
 
 ## Step by step
 
@@ -31,10 +38,13 @@ type take shape as you go.
 
 ### 2. Image
 
-- **Shape.** Choose how covers are framed: **Poster (2/3)** for tall covers (books, movies) or
-  **Square (sleeve)** for square art (vinyl, cards).
+- **Shape.** Choose how covers are framed on the plugin's own pages: **Poster (2/3)** for tall covers
+  (books, movies), **Square (sleeve)** for square art (vinyl, cards), or **Screen (16/9)** for wide
+  pictures. The grids use the card shape set in
+  [Personalization](Customizing-your-instance#card-shape).
+- **Default image.** Shown on items added without a picture. Leave it empty to keep the DVinyl logo.
 - **Secondary image.** Turn this on if each item should have a second picture (like the disc behind
-  a vinyl sleeve).
+  a vinyl sleeve). Every item can also hold a whole gallery of images, whatever you choose here.
 
 ### 3. Standard fields
 
@@ -55,12 +65,15 @@ Enable the ones that make sense for your type and skip the rest.
 If your items come in variants (New / Used, Standard / Collector, Sealed / Opened...), add them
 here. Each format gets its own **colored badge** and becomes a **filter** in the collection view.
 
+You can also pick a **preselected format**, already chosen when you add an item. Leave it on "No
+format" if you prefer to make the choice every time.
+
 ### 5. Custom fields
 
 This is where your type gets personal. Add your own fields, each with:
 
 - A **label** (for example Scale, Material, Number of pieces).
-- A **type**: Text, Number, Long text, Dropdown, Checkbox or Tags.
+- A **type**: Text, Number, Long text, Dropdown, Checkbox, Tags or Date.
 - A **section**: Main section (shown up top) or Metadata (secondary details).
 - Whether it is **required**.
 - For a **Dropdown**, the list of options (comma separated).
@@ -77,6 +90,10 @@ built-in ones.
   reserved by the app, and it will ask you to pick another if there is a clash.
 - Field names like `title`, `year` and `barcode` are already handled, so use the standard toggles
   for those rather than recreating them as custom fields.
+- Once created, the **Customize** button next to your plugin sets, per collection, what the cards
+  show, a field in the corner of the cover, and which of your fields (a Dropdown status, for
+  example) become **filters** on the collection page. See
+  [Customizing your instance](Customizing-your-instance#per-collection-look-for-a-media-type).
 - You can **edit** or **delete** your plugin later. Deleting it keeps the existing items safe in the
   database, they just become hidden until you recreate a type with the same name.
 - There is a limit of 30 custom plugins per instance, which is plenty for most collectors.

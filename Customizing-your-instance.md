@@ -25,14 +25,45 @@ Turn on the numbers you care about and hide the rest.
 
 ## Navbar shortcuts
 
-The navigation bar can hold **shortcuts** that jump straight to a filtered view, for example "Vinyls
-only", "Mangas", "Sealed LEGO" or "4K movies". Add the shortcuts that match how you browse, so your
-favorite views are always one click away.
+The navigation bar can hold up to 6 **shortcuts** that jump straight to a filtered view, for example
+"Vinyls only", "Mangas", "Sealed LEGO" or "4K movies". Add the shortcuts that match how you browse,
+so your favorite views are always one click away. On a phone, they show up as chips on the
+dashboard.
 
-## Quick add
+## Card shape
 
-The dashboard has a **quick add** button. You can choose which media type it targets, so adding your
-most common kind of item is instant.
+Under **Card aspect ratio**, choose the shape of the tiles in your collection, wishlist and dashboard
+grids. Each type still keeps its own shape on its item pages.
+
+## Quick add and scan mode
+
+- **Quick add:** make the **Add an item** button jump straight to the form of one media type,
+  instead of asking which type each time.
+- **Scan mode:** when a scanned code names one exact item (an ISBN) and the search returns a single
+  match, DVinyl adds it right away without the confirmation page, then brings you back to the add
+  page for the next one. Perfect for cataloguing a stack of books.
+
+## Where DVinyl opens
+
+In your account **Settings**, the **Startup** section decides where opening the app takes you:
+
+- **Default collection**: a given collection, or the last one you visited.
+- **Landing page**: the home dashboard, the collection, or the wishlist.
+- **Default view**: grid, table or [shelf](Virtual-shelves), or the last one you used.
+
+These are personal: every member sets their own.
+
+## A page about your collection
+
+Every collection can have an **info page**: a free page telling how it started, what is in it, or
+where to look things up. Collection admins write it from the **Collection** tab of the admin page,
+in Markdown (headings, bold, lists, links), with a live preview and a few images shown above the
+text.
+
+Turn on **Show the page** and a link appears on the home page, on the collection and in the
+navigation bar. Turn on **Visible from share links** if visitors of your
+[public share links](Users-and-sharing#share-links-showing-your-shelf-without-an-account) should read
+it too. Until it is shown, only you can see it.
 
 ## Enabling and disabling media types
 
@@ -43,9 +74,25 @@ tidy. A type whose API key is missing simply stays disabled until you add the ke
 
 ## Per-collection look for a media type
 
-Beyond themes, you can give a media type its own **icon** and **badge colors** for a specific
-collection. This is handy when the same type should look different across your libraries. Look for
-the customize option next to each plugin in the plugin editor.
+Beyond themes, each media type can be tuned for a specific collection. In the plugin editor, use the
+**Customize** button next to a plugin (built-in or your own):
+
+- Its **icon** and **badge colors**, and whether formats are sorted alphabetically.
+- **Card fields**: the details shown under each cover in the grids, like the year or the label.
+- **Corner of the cover**: a short field shown in a free corner of every cover (the edition, a
+  region, a condition...), in the corner of your choice. The top-right corner is kept for the format
+  badge.
+- **Filters**: which filters the collection page offers once this type is selected. Fields with a
+  fixed list of values, like a status, can be added as filters too.
+
+This is handy when the same type should look different across your libraries.
+
+## Where a type looks things up
+
+Some types can search more than one database: games use IGDB and ScreenScraper, books Hardcover and
+Open Library. In the collection's admin page (**Settings** tab, module settings), each type lists its
+sources in the order they are tried, with a note when one is missing its API key. Move them up or
+down to choose which one answers your searches first. Every source still feeds the image picker.
 
 ## Language
 

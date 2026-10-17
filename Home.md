@@ -9,16 +9,24 @@ collection manager.
 ## 📚 Guides
 
 - **[Getting around DVinyl](Getting-around-DVinyl)** Your first steps: add items, scan barcodes,
-  browse your collection and manage your wishlist.
+  search, filter and browse your collection, and manage your wishlist.
+- **[Virtual shelves](Virtual-shelves)** Draw your real furniture and see every item standing on its
+  spine, right where it sits at home.
+- **[Lists and playlists](Lists-and-playlists)** Gather items into lists (a backlog, this year's
+  favourites) and tracks into playlists.
 - **[Import your collection](Import-your-collection)** Bring in your existing library from Discogs,
-  Musik-Sammler or Goodreads in one go.
+  Musik-Sammler, Goodreads, Libib or any CSV file.
 - **[DVinyl on your phone](DVinyl-on-your-phone)** Install DVinyl as an app and add items on the go.
+- **[Printing labels](Printing-labels)** Print QR codes and barcodes for your items, one by one or a
+  whole sheet at a time.
+- **[AI assist](AI-assist)** Optional: recognise items from a photo, import a shelf from a picture,
+  and draft new collection types.
 - **[Customizing your instance](Customizing-your-instance)** Make DVinyl yours with themes, dashboard
-  widgets, navbar shortcuts and more.
+  widgets, navbar shortcuts, startup preferences and more.
 - **[Users and sharing](Users-and-sharing)** Collections, user roles, sharing your library, public
   share links and single sign-on.
 - **[Backups and restore](Backups-and-restore)** Save, move and restore your data: collection
-  backups versus whole-instance backups.
+  backups versus whole-instance backups, ZIP with images, CSV export.
 - **[Create a custom plugin (no code)](Create-a-custom-plugin-no-code)** Build your own collection
   type from the app, without writing a single line of code.
 
@@ -27,6 +35,8 @@ collection manager.
 - [Installation guide](https://github.com/Kyonew/DVinyl/blob/main/docs/getting-started.md)
 - [Docker deployment](https://github.com/Kyonew/DVinyl/blob/main/docs/docker.md)
 - [API keys](https://github.com/Kyonew/DVinyl/blob/main/docs/api-keys.md)
+- [AI Assist setup](https://github.com/Kyonew/DVinyl/blob/main/docs/ai.md)
+- [Public share links](https://github.com/Kyonew/DVinyl/blob/main/docs/sharing.md)
 - [Plugin development (code)](https://github.com/Kyonew/DVinyl/blob/main/docs/plugin-development.md)
 
 ## 💬 Need a hand?
