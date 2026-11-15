@@ -33,7 +33,7 @@ type take shape as you go.
 - **Creator field.** The main person or brand behind each item, like "Artist" is for music. Name it
   whatever fits: Manufacturer, Author, Brand, Publisher...
 - **Icon.** Pick a [Font Awesome](https://fontawesome.com/search?o=r&m=free) icon (the `fa-xxx`
-  name), so your type has a recognizable symbol in the navbar.
+  name), so your type has a recognizable symbol in the navigation.
 - **Color.** Choose the accent color from the palette. It colors the icon and the badges.
 
 ### 2. Image
@@ -41,7 +41,7 @@ type take shape as you go.
 - **Shape.** Choose how covers are framed on the plugin's own pages: **Poster (2/3)** for tall covers
   (books, movies), **Square (sleeve)** for square art (vinyl, cards), or **Screen (16/9)** for wide
   pictures. The grids use the card shape set in
-  [Personalization](Customizing-your-instance#card-shape).
+  the [studio](Customizing-your-instance#cards-and-text).
 - **Default image.** Shown on items added without a picture. Leave it empty to keep the DVinyl logo.
 - **Secondary image.** Turn this on if each item should have a second picture (like the disc behind
   a vinyl sleeve). Every item can also hold a whole gallery of images, whatever you choose here.
@@ -73,15 +73,17 @@ format" if you prefer to make the choice every time.
 This is where your type gets personal. Add your own fields, each with:
 
 - A **label** (for example Scale, Material, Number of pieces).
-- A **type**: Text, Number, Long text, Dropdown, Checkbox, Tags or Date.
+- A **type**: Text, Number, Long text, Dropdown, Checkbox, Tags, Date or **Repeating rows** (a small
+  table, like one row per disc or per side, with the columns you name).
 - A **section**: Main section (shown up top) or Metadata (secondary details).
 - Whether it is **required**.
 - For a **Dropdown**, the list of options (comma separated).
+- Optionally a **default value**, which a new item's form starts on.
 
 ### 6. Save
 
 Give the preview a last look, then hit **Create the plugin**. That is it! Your new type shows up
-right away in the navbar, the add menu, the collection tabs and the dashboard, exactly like the
+right away in the navigation, the add menu, the collection tabs and the home page, exactly like the
 built-in ones.
 
 ## Good to know
@@ -91,8 +93,8 @@ built-in ones.
 - Field names like `title`, `year` and `barcode` are already handled, so use the standard toggles
   for those rather than recreating them as custom fields.
 - Once created, the **Customize** button next to your plugin sets, per collection, what the cards
-  show, a field in the corner of the cover, and which of your fields (a Dropdown status, for
-  example) become **filters** on the collection page. See
+  show, a field in the corner of the cover, the table columns, which of your fields become
+  **filters** on the collection page, and where each one sits on the item page. See
   [Customizing your instance](Customizing-your-instance#per-collection-look-for-a-media-type).
 - You can **edit** or **delete** your plugin later. Deleting it keeps the existing items safe in the
   database, they just become hidden until you recreate a type with the same name.

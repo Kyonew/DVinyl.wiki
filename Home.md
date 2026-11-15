@@ -21,12 +21,14 @@ collection manager.
   whole sheet at a time.
 - **[AI assist](AI-assist)** Optional: recognise items from a photo, import a shelf from a picture,
   and draft new collection types.
-- **[Customizing your instance](Customizing-your-instance)** Make DVinyl yours with themes, dashboard
-  widgets, navbar shortcuts, startup preferences and more.
-- **[Users and sharing](Users-and-sharing)** Collections, user roles, sharing your library, public
-  share links and single sign-on.
+- **[Customizing your instance](Customizing-your-instance)** Make each collection yours in the
+  studio: styles, colours, navigation, background, home page widgets, and more.
+- **[Users and sharing](Users-and-sharing)** Collections, user roles, invite links, public share
+  links and single sign-on.
+- **[Requests and notifications](Requests-and-notifications)** Ask a member to borrow an item or
+  offer a gift, and get notified on your phone.
 - **[Backups and restore](Backups-and-restore)** Save, move and restore your data: collection
-  backups versus whole-instance backups, ZIP with images, CSV export.
+  backups versus whole-instance backups, automatic backups, copies of linked images, CSV export.
 - **[Create a custom plugin (no code)](Create-a-custom-plugin-no-code)** Build your own collection
   type from the app, without writing a single line of code.
 

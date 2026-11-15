@@ -14,6 +14,18 @@ are **two kinds of backup**, and the difference matters, so this page keeps them
 A simple way to remember it: a **collection backup** is one shelf; an **instance backup** is the
 whole house.
 
+## Where your data lives
+
+Since 4.0, DVinyl keeps everything in **one SQLite file**, `dvinyl.sqlite`, in its `data` folder
+(with Docker, the folder you mount on `/app/data`). Your uploaded images sit in `public/uploads`.
+
+Backing up these two folders works, but only while DVinyl is stopped: the file is in use while the
+app runs. The backups on this page can be made at any time, and the
+[automatic backups](#automatic-backups) do it for you.
+
+Coming from 3.x, which used MongoDB? See
+[Moving to SQLite](https://github.com/Kyonew/DVinyl/blob/main/docs/docker.md#-moving-to-sqlite).
+
 ## ZIP or JSON?
 
 Both kinds of backup come in two flavours:
@@ -34,8 +46,8 @@ Both can be imported back the same way: DVinyl recognises the file.
 Use this when you want to save, move or share **a single collection**.
 
 - **What is inside:** every item of the collection, that collection's own settings (enabled media
-  types, themes, widget layout...), its [shelves](Virtual-shelves) and its
-  [lists](Lists-and-playlists). It does **not** contain any user accounts, and it does not carry
+  types, look, home page...), its info page, its [shelves](Virtual-shelves), its
+  [lists](Lists-and-playlists) and its [request types and requests](Requests-and-notifications). It does **not** contain any user accounts, and it does not carry
   internal ids, so the file is safe to import into a different collection or even a different
   instance.
 - **Export:** open the collection's **admin page**, go to the **Collection** tab, find the
@@ -57,9 +69,9 @@ Good reasons to use a collection backup:
 
 Use this to save or migrate your **whole DVinyl server** in one file.
 
-- **What is inside:** all users, every collection with all of its items, settings, shelves and lists,
-  your no-code plugin types, your music's value history, and the login logs. One file, the complete
-  picture.
+- **What is inside:** all users, every collection with all of its items, settings, shelves, lists
+  and requests, your no-code plugin types, your music's value history, the instance settings and
+  the login logs. One file, the complete picture.
 - **Export:** open the **instance admin** page, go to the **Backup** tab, and click **Export ZIP** or
   **Export JSON**.
 - **Import:** in the same section, click **Import** and pick the file.
@@ -72,6 +84,10 @@ Use this to save or migrate your **whole DVinyl server** in one file.
 > Picked the wrong file? If you hand a **collection** backup to the instance import, DVinyl refuses it
 > and changes nothing, so a mix-up can no longer empty your server.
 
+A file edited by hand that could not go back as it is (an item twice, an account without its email,
+settings DVinyl cannot read) is refused **before anything is touched**, with a message naming the
+problem.
+
 Good reasons to use an instance backup:
 
 - Regular safety backups of your server.
@@ -82,7 +98,8 @@ Good reasons to use an instance backup:
 
 You do not need to be logged in to restore an **instance backup** on a fresh install: on the very
 first run, the **setup screen** lets you upload an instance backup to seed the server (users and all)
-in one step. This is the intended way to migrate to a new machine.
+in one step. This is the intended way to migrate to a new machine. If the server sets a
+`SETUP_TOKEN`, the setup screen asks for it first, for a restore as for a new account.
 
 Coming from an **older DVinyl** (before multiple collections existed)? Your old whole-instance export
 still works: DVinyl detects the older format on import and automatically upgrades it, rebuilding a
@@ -92,6 +109,42 @@ default collection and re-attaching your items to it. You do not have to convert
 > A **collection** backup cannot bootstrap a fresh instance on its own, because it contains no user
 > accounts. To set up a new server, restore an **instance** backup first, then import collection
 > backups into it if you need to.
+
+## Automatic backups
+
+Instance admins can have DVinyl write instance backups **on its own**: open the **instance admin**
+page, **Backup** tab, **Automatic backups**.
+
+- **How often**: every day or every week.
+- **What it holds**: a ZIP with the images, or a JSON without them.
+- **Backups to keep**: the oldest ones go after each backup that works.
+- **Folder**: leave it empty for the default, `backups` inside the `data` folder, so it is already
+  part of what you mount. With Docker, any other folder is a path inside the container: mount it
+  from the host (a NAS, another disk), or its backups are lost when the container is recreated. The
+  page warns you when the folder is not mounted. A server can also set and lock it with
+  `BACKUP_DIR`.
+
+**Back up now** runs one at once, and the page lists the backups with a download link. When a
+backup fails, the reason shows on the page and instance admins get a
+[notification](Requests-and-notifications).
+
+> [!WARNING]
+> These files hold every account with its password hash: keep the folder private.
+
+## Copies of linked images
+
+Covers chosen from a provider or pasted as an address are only links, which can break one day, and
+a ZIP backup cannot carry them. Instance admins can have DVinyl **download a copy** of them:
+**instance admin** page, **Backup** tab. It is off by default.
+
+- New links are copied after each save or refresh, and existing ones by a background pass with its
+  progress shown.
+- Each collection can follow the instance, or always or never download (**Copies of linked
+  images**, collection admin page, **Settings** tab).
+- DVinyl stops before the disk gets too full, and lists the addresses that no longer answer, so you
+  can try them again.
+
+Once copied, those images travel in your ZIP backups like the ones you uploaded.
 
 ## CSV export
 

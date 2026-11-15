@@ -16,6 +16,10 @@ own server, so your data never leaves it. Once installed, DVinyl keeps its conte
 and the home indicator, tints the status bar with your current theme, and works in portrait and
 landscape alike.
 
+Once installed, DVinyl can also send **notifications** to your phone (a request from a member, a due
+date, a new sign-in): turn them on per device. See
+[Requests and notifications](Requests-and-notifications).
+
 ## Finding your way around
 
 On a phone, DVinyl swaps the desktop menu for a **tab bar** at the bottom of the screen:
@@ -31,11 +35,11 @@ On a phone, DVinyl swaps the desktop menu for a **tab bar** at the bottom of the
 The tab bar shrinks down to its icons while you scroll down a long page, and comes back as soon as
 you scroll up. Deeper pages (an item, a list, a settings page) get a **back** button at the top.
 
-### The dashboard
+### The home page
 
-The phone dashboard is laid out like an app home screen: a greeting, tiles for your wishlist and your
-lists, a row of your **latest additions** to swipe through, your wishlist, and compact stats. Your
-[navbar shortcuts](Customizing-your-instance#navbar-shortcuts) show up as **chips** you can tap.
+The home page shows the widgets the collection's admin placed, laid out for a phone: some can be
+set to show only on phones, others only on large screens. The navigation
+[shortcuts](Customizing-your-instance#navigation) show up as **chips** you can tap.
 
 ### The collection
 
@@ -57,9 +61,10 @@ Item pages are laid out for a collector, not a media player:
 ### The account page
 
 The **Account** tab (or a tap on the collection's title) opens a page of grouped cards: your
-**collections**, **administration**, **appearance**, your **settings**, and **log out**. The admin,
-instance and personalization pages open on a menu of their sections, each one on its own screen, and
-**back** brings you to the menu.
+**collections**, **administration**, **appearance**, your **settings**, and **log out**. The admin
+and instance pages open on a menu of their sections, each one on its own screen, and **back** brings
+you to the menu. The [studio](Customizing-your-instance#the-studio) keeps its settings in a sheet
+you drag between three heights, with the preview above.
 
 ## Adding items on the go
 
@@ -89,9 +94,9 @@ opens it straight away if exactly one item matches.
 
 ## Tips
 
-- Unpacking a whole box? Turn on **Scan mode** in the personalization page: a scanned ISBN with a
+- Unpacking a whole box? Turn on **Scan mode** in the studio: a scanned ISBN with a
   single match is added straight away, and you land back on the scanner for the next one.
-- Add **navbar shortcuts** for the filtered views you check most (for example "Vinyls" or "4K
+- Add **navigation shortcuts** for the filtered views you check most (for example "Vinyls" or "4K
   movies"): they become one-tap chips on the phone dashboard. See
   [Customizing your instance](Customizing-your-instance).
 

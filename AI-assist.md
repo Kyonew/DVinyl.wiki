@@ -53,6 +53,9 @@ Collection admins get an **Import with AI** card in the collection's admin page,
 During the import, each row is looked up in the type's usual database to fill in the cover and the
 details, and checked again for duplicates.
 
+When the AI answers with nothing usable (an empty reply, or a blank template), DVinyl asks it once
+more on its own, then tells you plainly that nothing was found.
+
 ### Draft a no-code plugin
 
 In the [plugin editor](Create-a-custom-plugin-no-code), the **Or describe it and let AI draft it**

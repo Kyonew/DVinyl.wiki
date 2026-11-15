@@ -24,6 +24,11 @@ Bring in your Discogs collection or wantlist.
    - **Full**: also fetches tracklists for every release. Slower, but complete.
 5. Start the import.
 
+Your own data on Discogs comes along too: the **custom fields** of your Discogs collection
+(conditions, notes, anything you added) become DVinyl fields, created automatically, along with your
+**rating** and the **date added**. An import never replaces what you already filled in, and never
+brings back what you emptied.
+
 > [!TIP]
 > Your Discogs collection has to be **public** for DVinyl to read it. You can flip it back to private
 > afterwards.
@@ -102,6 +107,8 @@ everything in a review table before anything is saved. See [AI assist](AI-assist
 ## After an import
 
 - Items land in the collection that was active when you started.
+- The import runs on the server: you can leave the page and come back, it still shows how it went.
+  One import runs at a time per collection.
 - Re-running an import does not create duplicates of releases DVinyl can already match; it updates
   them instead.
 - Anything that could not be matched is simply skipped, so your existing items are safe.

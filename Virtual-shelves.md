@@ -42,8 +42,16 @@ Collection **editors** and **admins** can build the furniture. Open the shelf vi
 - Optionally give a shelf an **indicative capacity**. It shows a fill counter like "52 / 40" and
   shapes the drawing (see below), but it never stops you from filing more.
 
-Deleting a shelf or a whole piece of furniture never deletes items: what stood on it simply goes
-back to **Unsorted**.
+Deleting a shelf or a whole piece of furniture never deletes items. By default they keep the place
+they name, so building a shelf with that name again puts them back on it. Tick **Also take the items
+off the shelves I remove** to send them back to **Unsorted** instead.
+
+Items that still name a place no furniture holds are listed under **Places no furniture holds**:
+add a shelf with that name, or **Forget** the place (the items lose their location, nothing is
+deleted).
+
+The **Manage locations** link beside the location field of any item form opens this furniture
+editor directly.
 
 ## Filing items away
 

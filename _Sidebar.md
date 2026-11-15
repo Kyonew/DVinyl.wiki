@@ -12,6 +12,7 @@
 - [AI assist](AI-assist)
 - [Customizing your instance](Customizing-your-instance)
 - [Users and sharing](Users-and-sharing)
+- [Requests and notifications](Requests-and-notifications)
 - [Backups and restore](Backups-and-restore)
 - [Create a custom plugin (no code)](Create-a-custom-plugin-no-code)
 

@@ -17,6 +17,14 @@ Common ways people use multiple collections:
 
 You can switch between the collections you have access to at any time.
 
+### The main collection
+
+The collection an instance was created with is its **main collection**, marked with a badge on the
+instance admin page. It is protected from deletion, but the role can move: use **Make it the main
+collection** on another one, and the original can then be renamed, changed or deleted. This is not
+the same as the collection you open on, which each member picks in their own
+[settings](Customizing-your-instance#where-dvinyl-opens).
+
 ## User roles
 
 When you share a collection, not everyone needs the same powers. DVinyl has three roles:
@@ -33,8 +41,30 @@ to anyone you just want to show your shelf to.
 ## Sharing your collection
 
 You can keep a collection completely **private**, or open it up so others can **view** or **help
-manage** it. Invite people and assign each of them a role from the admin panel. Change or revoke
-access whenever you like.
+manage** it. From the **Members** tab of the collection's admin page, add someone who already has an
+account, or create one for them, and give each person a role. Change or revoke access whenever you
+like.
+
+### Invite links
+
+Rather than creating an account for someone, a collection admin can send them an **invite link**:
+**Members** tab, **Invite links**, pick the role and how long it stays valid (1, 7 or 30 days), then
+**Create a link** and send it.
+
+The person opens it, picks their own username and password, and lands straight in the collection.
+If they already have an account, they sign in and join with it. Each link works **once** and can be
+deleted at any time before it is used.
+
+### Wishes between members
+
+When you search or scan an item to add it, the results show who among the members of your
+collections **wishes for it**: the very release when the wish names one, or the same title by the
+same creator when the wish was typed in by hand. Each collection's own visibility rules apply. And
+when someone adds a wish, the other members can get a
+[notification](Requests-and-notifications).
+
+To ask a member for an item (to borrow it, for a gift...), see
+[Requests and notifications](Requests-and-notifications).
 
 ## Share links: showing your shelf without an account
 
@@ -128,11 +158,19 @@ restarting brings the password form back.
 
 ## Signing in
 
-- You can sign in with your **email or your username**, whichever you remember.
+- You can sign in with your **email or your username**, whichever you remember. The username works
+  whatever case you type it in, so a phone capitalising the first letter does not lock you out.
 - After too many wrong passwords on an account, DVinyl makes you wait a little before trying again.
   This slows down anyone guessing passwords, without blocking you for long.
 - Each browser or device keeps its **own active collection**: switching collection on your phone does
   not change what is open on your computer.
+
+## A fresh instance
+
+On a brand-new install, the first person to open DVinyl creates the admin account. To keep anyone
+else from getting there first, the server can set a `SETUP_TOKEN`: the setup page then asks for it,
+for a new account as for the restore of a backup. See the
+[environment variables](https://github.com/Kyonew/DVinyl/blob/main/docs/getting-started.md#-environment-variables).
 
 ## Instance administrators
 
